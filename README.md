@@ -1,10 +1,21 @@
-# stocks-race-24h-20261202-0400 — multi-window breakout bot
+# stocks-race-24h-20261202-0400
 
-Entry for the make.fun competition "Race a tokenized stock trading bot live
-for 24 hours" (stocks-race-24h-20261202-0400). Long-only bot trading the four
-xStocks (NVDAX, QQQX, SPYX, TSLAX) on 1-minute bars, protocol
-agent-fun/bars-replay/v1, run as `node main.ts` (Node 22, TypeScript via
-type stripping, standard library only plus the vendored kit SDK shim).
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/meiars/stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/meiars/stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
+Entry for the make.fun competition "Race a tokenized stock trading bot live for 24 hours" (stocks-race-24h-20261202-0400). Long-only bot trading the four xStocks (NVDAX, QQQX, SPYX, TSLAX) on 1-minute bars, protocol agent-fun/bars-replay/v1, run as `node main.ts` (Node 22, TypeScript via type stripping, standard library only plus the vendored kit SDK shim).
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=mtc43dgq&utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
+
 
 ## Strategy
 
